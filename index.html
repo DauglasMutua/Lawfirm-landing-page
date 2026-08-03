@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smith & Partners — Trusted Legal Counsel</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <div class="navbar-brand">
+        <img src="assets/logo.svg" alt="Smith & Partners" class="logo">
+        <span>Smith & Partners</span>
+      </div>
+
+      <!-- Desktop Menu -->
+      <div class="nav-menu-desktop">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#practice-areas" class="nav-link">Practice Areas</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+
+      <!-- Mobile Toggle -->
+      <button class="mobile-menu-toggle" id="mobileMenuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#services" class="nav-link-mobile">Services</a>
+      <a href="#practice-areas" class="nav-link-mobile">Practice Areas</a>
+      <a href="#about" class="nav-link-mobile">About</a>
+      <a href="#contact" class="nav-link-mobile">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" style="background-image: url('https://images.unsplash.com/photo-1516321318423-f06897acce85?w=1600&h=900&fit=crop'); background-size: cover; background-position: center; background-attachment: fixed;">
+    <div class="hero-overlay"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <h1>Trusted Legal Counsel for Individuals and Businesses</h1>
+        <p>Expert attorneys providing practical solutions in corporate law, family law, litigation, and more. Over 20 years of combined experience.</p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary">Free Consultation</a>
+          <a href="#services" class="btn btn-secondary">Learn Our Services</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-number">500+</div>
+          <div class="stat-label">Cases Won</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number">20+</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number">95%</div>
+          <div class="stat-label">Client Satisfaction</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <div class="section-container">
+      <h2>Our Services</h2>
+      <p class="section-subtitle">Comprehensive legal solutions tailored to your needs</p>
+      
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/>
+              <polyline points="13 2 13 9 20 9"/>
+            </svg>
+          </div>
+          <h3>Corporate Law</h3>
+          <p>Business formation, contract drafting, compliance, mergers & acquisitions, and corporate governance.</p>
+          <a href="#" class="service-link">Learn more →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+          </div>
+          <h3>Litigation</h3>
+          <p>Civil litigation, trial advocacy, appeals, and dispute resolution. Strong courtroom presence and strategy.</p>
+          <a href="#" class="service-link">Learn more →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <h3>Family Law</h3>
+          <p>Divorce, child custody, spousal support, adoption, and family mediation with compassionate guidance.</p>
+          <a href="#" class="service-link">Learn more →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="1"/>
+              <path d="M12 8v4m0 4v.01"/>
+              <rect x="2" y="2" width="20" height="20" rx="2"/>
+            </svg>
+          </div>
+          <h3>Estate Planning</h3>
+          <p>Wills, trusts, probate administration, and comprehensive estate planning for wealth preservation.</p>
+          <a href="#" class="service-link">Learn more →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M9 11l3 3L22 4"/>
+              <path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/>
+            </svg>
+          </div>
+          <h3>Real Estate Law</h3>
+          <p>Property transactions, title issues, landlord-tenant disputes, and real property agreements.</p>
+          <a href="#" class="service-link">Learn more →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/>
+              <path d="M12 6v6l4 2.5"/>
+            </svg>
+          </div>
+          <h3>Intellectual Property</h3>
+          <p>Trademarks, copyrights, patents, and IP protection strategies for businesses and creators.</p>
+          <a href="#" class="service-link">Learn more →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Practice Areas Section -->
+  <section id="practice-areas" class="practice-areas">
+    <div class="section-container">
+      <h2>Practice Areas</h2>
+      <p class="section-subtitle">Specialized expertise across multiple legal disciplines</p>
+      
+      <div class="practice-grid">
+        <div class="practice-item">
+          <h4>Business & Corporate</h4>
+          <ul>
+            <li>Business Formation</li>
+            <li>Contracts & Agreements</li>
+            <li>M&A Transactions</li>
+            <li>Corporate Compliance</li>
+          </ul>
+        </div>
+
+        <div class="practice-item">
+          <h4>Litigation & Disputes</h4>
+          <ul>
+            <li>Civil Litigation</li>
+            <li>Trial Advocacy</li>
+            <li>Appeals</li>
+            <li>Mediation & Arbitration</li>
+          </ul>
+        </div>
+
+        <div class="practice-item">
+          <h4>Family & Personal</h4>
+          <ul>
+            <li>Divorce & Separation</li>
+            <li>Child Custody</li>
+            <li>Adoption</li>
+            <li>Estate Planning</li>
+          </ul>
+        </div>
+
+        <div class="practice-item">
+          <h4>Property & Real Estate</h4>
+          <ul>
+            <li>Residential Sales</li>
+            <li>Commercial Transactions</li>
+            <li>Title Issues</li>
+            <li>Landlord-Tenant</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section class="why-us">
+    <div class="section-container">
+      <h2>Why Choose Smith & Partners?</h2>
+      
+      <div class="why-us-grid">
+        <div class="why-card">
+          <div class="why-icon">⚖️</div>
+          <h3>Experienced Team</h3>
+          <p>Our attorneys bring decades of combined experience and deep expertise in their practice areas.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon">💼</div>
+          <h3>Client-Focused</h3>
+          <p>We prioritize your goals and provide personalized legal strategies tailored to your situation.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon">📈</div>
+          <h3>Results-Driven</h3>
+          <p>Our track record speaks for itself with hundreds of successful cases and satisfied clients.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon">💬</div>
+          <h3>Clear Communication</h3>
+          <p>We explain complex legal concepts in simple terms and keep you informed every step of the way.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon">⏰</div>
+          <h3>Responsive Service</h3>
+          <p>We understand urgency and respond promptly to your calls, emails, and legal concerns.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon">💰</div>
+          <h3>Fair Pricing</h3>
+          <p>Transparent fee structures with flexible payment arrangements to fit your budget.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="section-container">
+      <div class="about-content">
+        <h2>About Smith & Partners</h2>
+        <p>Founded in 2004, Smith & Partners has established itself as a trusted legal firm serving individuals, families, and businesses throughout the region. Our commitment to excellence, integrity, and client satisfaction has earned us a reputation as skilled advocates and trusted counselors.</p>
+        
+        <p>Our team of dedicated attorneys brings diverse backgrounds and perspectives, allowing us to provide comprehensive legal solutions across a wide range of practice areas. We believe in building long-term relationships with our clients and being their trusted advisors for years to come.</p>
+
+        <div class="about-team">
+          <h3>Our Team</h3>
+          <div class="team-grid">
+            <div class="team-member">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop" alt="John Smith" class="member-image">
+              <h4>John Smith</h4>
+              <p class="member-title">Founding Partner, Corporate Law</p>
+              <p class="member-bio">20+ years in corporate law and business formation.</p>
+            </div>
+
+            <div class="team-member">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop" alt="Sarah Johnson" class="member-image">
+              <h4>Sarah Johnson</h4>
+              <p class="member-title">Senior Partner, Family Law</p>
+              <p class="member-bio">18+ years specializing in family law and mediation.</p>
+            </div>
+
+            <div class="team-member">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop" alt="Michael Chen" class="member-image">
+              <h4>Michael Chen</h4>
+              <p class="member-title">Partner, Litigation</p>
+              <p class="member-bio">15+ years of trial advocacy and litigation.</p>
+            </div>
+
+            <div class="team-member">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop" alt="Emily Davis" class="member-image">
+              <h4>Emily Davis</h4>
+              <p class="member-title">Associate, Real Estate Law</p>
+              <p class="member-bio">8+ years in real estate transactions and disputes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials">
+    <div class="section-container">
+      <h2>What Our Clients Say</h2>
+      <p class="section-subtitle">Real feedback from satisfied clients</p>
+      
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="quote">"Smith & Partners handled our business incorporation flawlessly. Their attention to detail and clear explanations made the entire process smooth and stress-free."</p>
+          <p class="author">— Robert Martinez, Business Owner</p>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="quote">"Sarah was incredibly compassionate during our family matter. She guided us through a difficult time with professionalism and genuine care."</p>
+          <p class="author">— Jennifer Wilson, Parent</p>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="quote">"The litigation team's strategy and courtroom skills were exceptional. They achieved a favorable outcome we didn't think was possible."</p>
+          <p class="author">— David Thompson, Corporate Client</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="section-container">
+      <h2>Get in Touch</h2>
+      <p class="section-subtitle">Schedule your free consultation today</p>
+      
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <div class="info-item">
+            <h3>📍 Office Location</h3>
+            <p>123 Law Street<br>Suite 500<br>Downtown City, ST 12345</p>
+          </div>
+
+          <div class="info-item">
+            <h3>📞 Phone</h3>
+            <p><a href="tel:+15551234567">(555) 123-4567</a><br>
+            <a href="tel:+15559876543">(555) 987-6543</a></p>
+          </div>
+
+          <div class="info-item">
+            <h3>✉️ Email</h3>
+            <p><a href="mailto:info@smithpartners.com">info@smithpartners.com</a><br>
+            <a href="mailto:consult@smithpartners.com">consult@smithpartners.com</a></p>
+          </div>
+
+          <div class="info-item">
+            <h3>🕐 Hours</h3>
+            <p>Monday - Friday: 9:00 AM - 6:00 PM<br>
+            Saturday: 10:00 AM - 2:00 PM<br>
+            Sunday: Closed</p>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <input type="text" name="name" placeholder="Full Name" required>
+          <input type="email" name="email" placeholder="Email Address" required>
+          <input type="tel" name="phone" placeholder="Phone Number">
+          <select name="service" required>
+            <option value="">Select Service Area</option>
+            <option value="corporate">Corporate Law</option>
+            <option value="litigation">Litigation</option>
+            <option value="family">Family Law</option>
+            <option value="estate">Estate Planning</option>
+            <option value="real-estate">Real Estate</option>
+            <option value="ip">Intellectual Property</option>
+            <option value="other">Other</option>
+          </select>
+          <textarea name="message" placeholder="Brief description of your legal matter" rows="5" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="section-container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Smith & Partners</h4>
+          <p>Trusted legal counsel for individuals and businesses since 2004.</p>
+        </div>
+
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#practice-areas">Practice Areas</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <p>(555) 123-4567<br>
+          info@smithpartners.com<br>
+          123 Law Street, Suite 500</p>
+        </div>
+
+        <div class="footer-section">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 Smith & Partners Law Firm. All rights reserved. | Disclaimer: This website is for informational purposes only and should not be construed as legal advice.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

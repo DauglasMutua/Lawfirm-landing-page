@@ -1,0 +1,30 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle (optional) -->
+  <circle cx="50" cy="50" r="48" fill="#2c5aa0" opacity="0.1"/>
+  
+  <!-- Book/Law icon -->
+  <g transform="translate(50, 50)">
+    <!-- Left page -->
+    <path d="M -15 -20 L -15 20 L 0 20 L 0 -20 Z" fill="#2c5aa0" stroke="#1a3a52" stroke-width="2"/>
+    
+    <!-- Right page -->
+    <path d="M 0 -20 L 0 20 L 15 20 L 15 -20 Z" fill="#c9a961" stroke="#1a3a52" stroke-width="2"/>
+    
+    <!-- Spine -->
+    <line x1="0" y1="-20" x2="0" y2="20" stroke="#1a3a52" stroke-width="1.5"/>
+    
+    <!-- Lines on left page (representing text) -->
+    <line x1="-12" y1="-10" x2="-3" y2="-10" stroke="#1a3a52" stroke-width="1" opacity="0.5"/>
+    <line x1="-12" y1="-5" x2="-3" y2="-5" stroke="#1a3a52" stroke-width="1" opacity="0.5"/>
+    <line x1="-12" y1="0" x2="-3" y2="0" stroke="#1a3a52" stroke-width="1" opacity="0.5"/>
+    <line x1="-12" y1="5" x2="-3" y2="5" stroke="#1a3a52" stroke-width="1" opacity="0.5"/>
+    <line x1="-12" y1="10" x2="-3" y2="10" stroke="#1a3a52" stroke-width="1" opacity="0.5"/>
+    
+    <!-- Lines on right page -->
+    <line x1="3" y1="-10" x2="12" y2="-10" stroke="#1a3a52" stroke-width="1" opacity="0.5"/>
+    <line x1="3" y1="-5" x2="12" y2="-5" stroke="#1a3a52" stroke-width="1" opacity="0.5"/>
+    <line x1="3" y1="0" x2="12" y2="0" stroke="#1a3a52" stroke-width="1" opacity="0.5"/>
+    <line x1="3" y1="5" x2="12" y2="5" stroke="#1a3a52" stroke-width="1" opacity="0.5"/>
+    <line x1="3" y1="10" x2="12" y2="10" stroke="#1a3a52" stroke-width="1" opacity="0.5"/>
+  </g>
+</svg>
